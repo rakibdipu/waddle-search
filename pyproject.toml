@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waddle-search"
+version = "0.1.0"
+description = "Zero-dependency fuzzy search and string matching engine with trigram indexing."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+waddle-search = "waddle_search.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
